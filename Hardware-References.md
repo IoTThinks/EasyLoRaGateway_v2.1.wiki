@@ -6,3 +6,6 @@
 * Continuous Reception Operating Mode
 ![image](https://user-images.githubusercontent.com/29994971/64909666-722a6700-d739-11e9-980c-b97ca7aa96bb.png)
 ![image](https://user-images.githubusercontent.com/29994971/64909669-7f475600-d739-11e9-9735-ef8a0d5d9cf8.png)
+* Rx Single and Rx Continuous Use Cases
+![image](https://user-images.githubusercontent.com/29994971/64909692-c5041e80-d739-11e9-9dcb-5db4bed0b015.png)
+
