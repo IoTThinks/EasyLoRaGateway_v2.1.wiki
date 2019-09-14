@@ -8,4 +8,7 @@
 ![image](https://user-images.githubusercontent.com/29994971/64909669-7f475600-d739-11e9-9735-ef8a0d5d9cf8.png)
 * Rx Single and Rx Continuous Use Cases (p41)
 ![image](https://user-images.githubusercontent.com/29994971/64909692-c5041e80-d739-11e9-9dcb-5db4bed0b015.png)
+* Temp sensor & battery indicator
+![image](https://user-images.githubusercontent.com/29994971/64909851-4a3c0300-d73b-11e9-8c8b-4d5b5fbdbe01.png)
+
 
