@@ -10,4 +10,4 @@
 ### [2.2 Compile Easy LoRa Gateway](https://github.com/IoTThinks/EasyLoRaGateway_v2.1/wiki/Compile-Easy-LoRa-Gateway)
 
 ## 3. References
-### [3.1 Hardware References](https://github.com/IoTThinks/EasyLoRaGateway_v2.1/wiki/References)
+### [3.1 Hardware References](https://github.com/IoTThinks/EasyLoRaGateway_v2.1/wiki/Hardware-References)
