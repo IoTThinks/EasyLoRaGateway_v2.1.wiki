@@ -11,4 +11,4 @@
 
 ## 3. References
 ### [3.1 Hardware References](https://github.com/IoTThinks/EasyLoRaGateway_v2.1/wiki/Hardware-References)
-### [3.2 Software References] (https://github.com/IoTThinks/EasyLoRaGateway_v2.1/wiki/Software-References)
+### [3.2 Software References](https://github.com/IoTThinks/EasyLoRaGateway_v2.1/wiki/Software-References)
