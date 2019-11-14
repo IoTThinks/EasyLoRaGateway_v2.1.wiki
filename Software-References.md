@@ -3,7 +3,6 @@
 * Basic MQTT API: https://thingsboard.io/docs/reference/mqtt-api/
 
 Task priority in ESP32
-* Default 1
 * ipc0 24
 * wifi 23
 * btController 23
@@ -12,3 +11,5 @@ Task priority in ESP32
 * pmT 21
 * btuT 20
 * Btc_task 19
+* Default 1
+* idle 0
