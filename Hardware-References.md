@@ -11,6 +11,11 @@
 * Temp sensor & battery indicator
 ![image](https://user-images.githubusercontent.com/29994971/64909895-b4ed3e80-d73b-11e9-864e-5da3652bab9e.png)
 
+## Transmission and Receive Sequence (Page 38 and 39)
+![image](https://user-images.githubusercontent.com/29994971/69789981-29406580-11f4-11ea-91dc-8388178dd9a6.png)
+
+![image](https://user-images.githubusercontent.com/29994971/69790012-38271800-11f4-11ea-96f8-58b8b5c3f76a.png)
+
 ## Register Table Summary (From page 90)
 ![image](https://user-images.githubusercontent.com/29994971/69732725-b89b3980-115e-11ea-9929-0a11edcfc919.png)
 ![image](https://user-images.githubusercontent.com/29994971/69732747-c486fb80-115e-11ea-828a-4109b2dbc982.png)
