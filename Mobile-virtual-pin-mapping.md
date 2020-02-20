@@ -19,8 +19,8 @@ Virtual pin mapping for each node
 * x=2: On/off switch P2
 * x=3: RS485 sensor 1
 * x=4: RS485 sensor 2
-* x=5: 
-* x=6
-* x=7
-* x=8
-* x=9
+* x=5: I2C sensor 1
+* x=6: I2C sensor 2
+* x=7: Reserved
+* x=8: Reserved
+* x=9: Reserved
