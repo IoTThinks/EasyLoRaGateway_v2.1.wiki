@@ -1,12 +1,26 @@
 # Goals
 * Pin mapping for Blynk control of Easy LoRa gateway
+* User can decide the GUI based on supported virtual pins.
 
 ![image](https://user-images.githubusercontent.com/29994971/74899935-cfa19e80-53d0-11ea-843b-0649cd901ccb.png)
 
-## System
+## 1. System
 * V0: Reboot
 * V1: System status
 * V2: System log
 
-## Node
-* V1[x] for node 1, V2[x] for node 2, V3[x] for node 3
+## 2. Nodes
+Each node has up-to-10 virtual pins for control and sensor data
+* V1[x] for node 1, V2[x] for node 2, V3[x] for node 3...
+
+Virtual pin mapping for each node
+* x=0
+* x=1
+* x=2
+* x=3
+* x=4
+* x=5
+* x=6
+* x=7
+* x=8
+* x=9
