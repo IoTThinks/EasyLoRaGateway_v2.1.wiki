@@ -2,8 +2,6 @@
 * Pin mapping for Blynk control of Easy LoRa gateway
 * User can decide the GUI based on supported virtual pins.
 
-![image](https://user-images.githubusercontent.com/29994971/74899935-cfa19e80-53d0-11ea-843b-0649cd901ccb.png)
-
 ## 1. System
 * V0: Reboot
 * V1: System status
@@ -24,3 +22,8 @@ Virtual pin mapping for each node
 * x=7: Reserved
 * x=8: Reserved
 * x=9: Reserved
+
+## 3. Sample usage
+Users can drag and drop their own Blynk app with pre-defined virtual pins.
+
+![image](https://user-images.githubusercontent.com/29994971/74899935-cfa19e80-53d0-11ea-843b-0649cd901ccb.png)
