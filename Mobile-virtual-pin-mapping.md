@@ -14,12 +14,12 @@ Each node has up-to-10 virtual pins for control and sensor data
 * V1[x] for node 1, V2[x] for node 2, V3[x] for node 3...
 
 Virtual pin mapping for each node
-* x=0
-* x=1
-* x=2
-* x=3
-* x=4
-* x=5
+* x=0: Reserved
+* x=1: On/off switch P1
+* x=2: On/off switch P2
+* x=3: RS485 sensor 1
+* x=4: RS485 sensor 2
+* x=5: 
 * x=6
 * x=7
 * x=8
