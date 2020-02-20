@@ -1,5 +1,6 @@
 # Goals
 * Pin mapping for Blynk control of Easy LoRa gateway
+![image](https://user-images.githubusercontent.com/29994971/74899935-cfa19e80-53d0-11ea-843b-0649cd901ccb.png)
 
 ## System
 * V0: Reboot
